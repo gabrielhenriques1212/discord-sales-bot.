@@ -1,0 +1,14 @@
+{
+  "name": "discord-sales-bot",
+  "version": "1.0.0",
+  "description": "Bot de Discord para registrar relatórios de vendas com botão, modal, edição e exclusão.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}
